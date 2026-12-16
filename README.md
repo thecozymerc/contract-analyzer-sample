@@ -2,7 +2,7 @@
 
 A contract-review tool built by a deal desk operator: upload a contract, get the key points pulled out and the risky clauses flagged.
 
-**This repository is a SAMPLE.** It shows a small excerpt of how the tool reads a contract — 3 of its checks. The production system runs a 51-point review covering pricing, payment terms, renewal and termination, liability, SLAs, and legal/data clauses, plus behavioral pattern checks. **The full implementation is proprietary and is not published.**
+**This repository is a SAMPLE.** It shows a small excerpt of how the tool reads a contract — 3 of its checks. The production system runs a 51-point review — and counting, with regular updates — covering pricing, payment terms, renewal and termination, liability, SLAs, and legal/data clauses, plus behavioral pattern checks. **The full implementation is proprietary and is not published.**
 
 ## What's in this sample
 

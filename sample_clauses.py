@@ -1,10 +1,11 @@
 """
 SAMPLE — excerpt from the proprietary Contract Analyzer.
 
-This file shows 3 of the production system's 51 contract checks
-(dates, money, parties). The full implementation — the complete
-51-point review, evidence highlighting, and per-flag cost and
-action guidance — is proprietary and is not published.
+This file shows 3 checks from the production system's 51-point
+review — and counting, with regular updates (dates, money, parties).
+The full implementation — the complete review, evidence highlighting,
+and per-flag cost and action guidance — is proprietary and is not
+published.
 
 © Joseph Conte. All rights reserved.
 """
