@@ -8,6 +8,8 @@ A contract-review tool built by a deal desk operator: upload a contract, get the
 
 `sample_clauses.py` — an excerpt of the clause parser: it finds dates, dollar amounts, and the contracting parties in raw contract text. In the production tool this is the first pass; the full review layers the complete 51-point check set, evidence highlighting, and a per-flag cost and recommended-action guide on top of it.
 
+[Sample iteration: When the amendment disagrees](SAMPLE-ITERATION.md) shows how we test a change privately, reproduce failures, and decide when it’s ready to release.
+
 ## Why only a sample
 
 The value of the tool is the review framework behind it — which clauses matter, what each one costs, and what to do about it — built from 15+ years of commercial contracts and deal desk work. That framework is the product, so it stays closed. This sample exists so you can see the workmanship.
